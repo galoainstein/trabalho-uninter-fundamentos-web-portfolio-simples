@@ -3,6 +3,6 @@ Este projeto é uma demonstação de conceitos básicos de HTML, CSS e JS para c
 Desenvolvido na disciplina "Fundamentos de Programação Web", dentro do curso "Análise e Desenvolvimento de Sistemas" pela UNINTER.
 
 Hospedagem através do Vercel:
->https://trabalho-uninter-24-12-09-galoainstein.vercel.app/index.html
+>https://trabalho-uninter-fundamentos-web-po.vercel.app/
 
 <sub>Dados contidos podem estar desatualizados, isto apenas serve fins educativos.</sub>
