@@ -1,0 +1,230 @@
+:root {
+    --bg: #eff4fb;
+    --card: #ffffff;
+    --card-soft: #f7fbff;
+    --text: #1f2937;
+    --muted: #505f75;
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --border: #d3e0ec;
+    --shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: linear-gradient(180deg, #eef5fb 0%, #f9fbff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 2rem 1rem 3rem;
+}
+
+body > * {
+    width: 100%;
+    max-width: 1000px;
+}
+
+main,
+.page-wrapper {
+    width: 100%;
+    max-width: 1000px;
+}
+
+header,
+section,
+article,
+#texto-pagina,
+#formulario-contato {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+
+#nome-aluno {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 0.8rem 0 0.4rem;
+    text-align: center;
+}
+#ru-aluno {
+    font-size: 0.95rem;
+    margin: 0 0 1.5rem;
+    color: var(--muted);
+    text-align: center;
+}
+
+#titulo-pagina {
+    font-size: clamp(1.4rem, 2vw, 1.8rem);
+    margin: 3rem auto 1.5rem;
+    text-align: center;
+    padding: 1.05rem 1.5rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    width: min(100%, 980px);
+    position: relative;
+    z-index: 2;
+}
+
+#texto-pagina,
+.lista-container,
+#formulario-contato {
+    margin-top: 2rem;
+}
+
+#texto-pagina {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: var(--text);
+    margin: 0;
+    padding: 2rem;
+}
+
+#voltar-btn {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 10;
+}
+
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem auto;
+    width: fit-content;
+}
+
+.button-container > a,
+.button-container > button {
+    padding: 0.95rem 1.6rem;
+    background: var(--primary);
+    border: none;
+    border-radius: 999px;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 12px 28px rgba(37, 99, 235, 0.18);
+    flex: 0 1 auto;
+    white-space: nowrap;
+}
+
+.button-container > a:hover,
+.button-container > button:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+}
+.lista-container {
+    display: grid;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+    padding: 1.8rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+.titulo-lista {
+    font-size: 1.15rem;
+    margin: 0 0 0.75rem;
+    color: #111827;
+}
+.lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 1rem;
+}
+.lista > li {
+    padding: 1.1rem 1.2rem;
+    border-radius: 18px;
+    background: var(--card-soft);
+    border: 1px solid rgba(209, 219, 232, 0.92);
+}
+.lista > li > h4, .lista > li > h5, .lista > li > h6 {
+    margin: 0 0 0.35rem;
+}
+.lista > li .button-container {
+    justify-content: flex-start;
+    width: auto;
+}
+#formacao-academica > li {
+    margin-bottom: 1rem;
+}
+#formulario-contato {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.9rem;
+    padding: 2rem;
+    width: 100%;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+#formulario-contato > label {
+    font-weight: 600;
+    color: var(--text);
+}
+#formulario-contato > input, #formulario-contato > textarea {
+    width: 100%;
+    margin: 0;
+    padding: 1rem;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    color: var(--text);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+#formulario-contato > input:focus, #formulario-contato > textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+#formulario-contato > .button-container {
+    margin-top: 1rem;
+}
+img {
+    width: 100%;
+    max-width: 520px;
+    border-radius: 24px;
+    margin-top: 1rem;
+    box-shadow: var(--shadow);
+}
+
+@media (max-width: 720px) {
+    body {
+        padding: 1rem 0.8rem;
+    }
+
+    #texto-pagina,
+    .lista-container,
+    #formulario-contato {
+        padding: 1.25rem;
+    }
+
+    .button-container {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .button-container > a,
+    .button-container > button {
+        width: auto;
+        min-width: 160px;
+    }
+}
